@@ -1,0 +1,5 @@
+crewai[google-genai]==1.15.56
+streamlit==1.69.0
+pymongo==4.20.3
+requests==2.34.2
+pandas>=2.2,<4
